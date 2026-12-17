@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         REGISTRY = 'ghcr.io'
-        IMAGE_NAME = '	saurabh-iema/nextjs'
+        IMAGE_NAME = 'saurabh-iema/nextjs'
     }
 
     stages {
